@@ -1,0 +1,12 @@
+FROM apache/flink:1.17.2
+
+# Install Python + PyFlink
+RUN apt-get update && \
+    apt-get install -y python3 python3-pip && \
+    pip3 install apache-flink==1.17.2
+
+# Copy JARs into shared location
+COPY jars/*.jar /opt/flink/lib/
+
+# Set PYFLINK_INCLUDE_JARS to load connectors
+ENV PYFLINK_INCLUDE_JARS=file:///opt/extra_jars/*

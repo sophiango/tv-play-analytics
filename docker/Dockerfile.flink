@@ -1,0 +1,4 @@
+FROM flink:1.17-scala_2.12
+
+# Copy Iceberg JAR into Flink's lib folder
+COPY jars/*.jar /opt/flink/lib/

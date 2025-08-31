@@ -1,0 +1,40 @@
+# Maven / SBT / Gradle build files
+target/
+.project
+.classpath
+.settings/
+.idea/
+*.iml
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env
+.venv
+*.env
+*.egg-info/
+
+# Flink job artifacts
+flink-output/
+flink-checkpoints/
+flink-savepoints/
+*.jar
+
+# VSCode
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker
+**/.docker-volume/
+docker-compose.override.yml
+
+.*env
+
+# Iceberg warehouse (local table data)
+iceberg/
